@@ -43,6 +43,10 @@ The regime has persisted out of sample on daily data. The monthly link has weake
   (about 3, 6, and 12 months), and
   separate regressions for 2004–2019 and 2020–2024 on daily and monthly returns.
 
+## Methodology and tools
+
+I framed the research question, designed the analysis, and validated every result. I used LLM assistants (ChatGPT, then Claude) to pressure-test and strengthen the statistical methods, and to automate repetitive workflow steps such as repository setup and commits.
+
 ## Run it
 
 ```bash
