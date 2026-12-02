@@ -52,6 +52,7 @@ I framed the research question, designed the analysis, and validated every resul
 ```bash
 pip install -r requirements.txt
 jupyter notebook "Stock Bond Correlation.ipynb"
+jupyter notebook "Stock Bond Correlation - data to 11.20.2026.ipynb"
 ```
 
 Or open the notebook in [Google Colab](https://colab.research.google.com/) and choose **Runtime → Run all**.
