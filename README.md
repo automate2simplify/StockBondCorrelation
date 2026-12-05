@@ -26,7 +26,7 @@ Splitting the sample at 2020 reveals the shift.
 
 ## Update through November 2026
 
-A second notebook, `Stock Bond Correlation - data to 11.20.2026.ipynb`, extends the data to the latest trading day and tests 2025 onward, a period the original study never saw.
+A second notebook, `Stock Bond Correlation - data to 11.20.2026.ipynb`, extends the data to the latest trading day and tests 2025 onward.
 
 | | 2020–Nov 2026 | 2025–Nov 2026 (out of sample) |
 |---|---|---|
@@ -62,7 +62,7 @@ For what each statistical test does, why it was chosen, and how to read the resu
 
 ## Methodology and tools
 
-I framed the research question, designed the analysis, and validated every result. I used LLM assistants (ChatGPT, then Claude) to pressure-test and strengthen the statistical methods, and to automate repetitive workflow steps such as repository setup and commits.
+I framed the research question, designed the analysis, and validated every result. I used LLM assistants (ChatGPT for the first analysis, then Claude for subsequent analyses) to pressure-test and strengthen the statistical methods, and to automate repetitive workflow steps such as repository setup and commits.
 
 ## Run it
 
