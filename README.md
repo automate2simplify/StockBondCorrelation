@@ -35,7 +35,24 @@ A second notebook, `Stock Bond Correlation - data to 11.20.2026.ipynb`, extends 
 
 The regime has persisted out of sample on daily data. The monthly link has weakened in 2025–2026 but is not yet conclusive.
 
+## Does inflation explain the shift?
+
+A third notebook, [`Stock Bond Correlation and Inflation.ipynb`](Stock%20Bond%20Correlation%20and%20Inflation.ipynb), tests the most common explanation for the 2020 regime change and checks the break date formally. It adds US CPI (headline and core) and the 10-year Treasury yield from FRED, and labels each month with the CPI investors knew at the time.
+
+- **Stocks and bonds move together when inflation is high.** The monthly correlation is **+0.40** when CPI is above 3%, versus **+0.05** otherwise. The difference is statistically significant (p = 0.004).
+- **The effect grows with inflation:** +0.35 above 2.5%, +0.40 above 3%, +0.57 above 4%.
+- **Core inflation matters more than headline.** With core CPI above 3%, the correlation is **+0.67**. That points to broad, persistent inflation as the driver, not energy spikes.
+- **The limit:** before 2020, high headline inflation (mostly oil, with core low) changed nothing (p = 0.52). The finding rests on one episode, so it's consistent with the inflation explanation but doesn't prove it.
+- **The data picks March 2020 as the break, and it's statistically significant.** Scanning every possible date puts the largest break there (bootstrap p = 0.011), which validates the date the first notebook chose by eye.
+- **The regime still holds today:** CPI is 3.9% and the 1-year correlation is +0.24.
+
+*Data note:* no CPI was published for October 2025 (government shutdown). The month is filled by interpolation. Leaving it blank gives the same result. See [METHODOLOGY.md](METHODOLOGY.md).
+
+![Stock-bond correlation and inflation](figures/Correlation%20and%20Inflation.png)
+
 ## Data and method
+
+For what each statistical test does, why it was chosen, and how to read the results, see [METHODOLOGY.md](METHODOLOGY.md).
 
 - **Equities:** SPY (S&P 500 ETF). **Bonds:** AGG (US Aggregate Bond ETF). Adjusted closes, so returns include distributions.
 - **Period:** AGG inception (late 2003) to December 31, 2024. Source: Yahoo Finance via `yfinance`.
@@ -53,6 +70,7 @@ I framed the research question, designed the analysis, and validated every resul
 pip install -r requirements.txt
 jupyter notebook "Stock Bond Correlation.ipynb"
 jupyter notebook "Stock Bond Correlation - data to 11.20.2026.ipynb"
+jupyter notebook "Stock Bond Correlation and Inflation.ipynb"
 ```
 
 Or open the notebook in [Google Colab](https://colab.research.google.com/) and choose **Runtime → Run all**.
@@ -60,8 +78,7 @@ Or open the notebook in [Google Colab](https://colab.research.google.com/) and c
 ## Limitations
 
 - Two ETFs stand in for each asset class.
-- The 2020 regime break is chosen by eye; a formal structural-break test is a natural next step.
-- Adding inflation (CPI or breakevens) would test the most common explanation for the regime change.
+- The inflation test rests mainly on one episode (2021 onward). Inflation surprises or market-implied inflation (breakevens) would sharpen it.
 
 ---
 Phillip Kim · [LinkedIn](https://www.linkedin.com/in/phillip-kim)
